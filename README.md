@@ -1,5 +1,5 @@
 # msba503-object-detection
-Comparison of YOLOv8 vs Faster R-CNN for vehicle detection
+(Comparison of YOLOv8 vs Faster R-CNN for vehicle detection)
 
 Overview:
 This project compares YOLOv8 and Faster R-CNN on a set of vehicle images. Both models are evaluated based on the number of detected objects, confidence scores, and inference time. An additional brightness metric is extracted for each image.
