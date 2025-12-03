@@ -1,0 +1,11 @@
+image,yolo_total_vehicles,yolo_cars,yolo_trucks,yolo_buses,yolo_motorcycles,yolo_bicycles,yolo_airplanes,yolo_avg_conf,yolo_time_sec,faster_total_vehicles,faster_cars,faster_trucks,faster_buses,faster_motorcycles,faster_bicycles,faster_airplanes,faster_avg_conf,faster_time_sec
+bmw.jpg,1,1,0,0,0,0,0,0.893,1.1061,1,1,0,0,0,0,0,0.99,6.3171
+electric skateboard.jpg,0,0,0,0,0,0,0,0.0,0.5698,0,0,0,0,0,0,0,0.0,4.9582
+generic truck.jpg,1,0,1,0,0,0,0,0.905,0.3994,1,0,1,0,0,0,0,0.958,6.1693
+helicopter.jpg,1,0,0,0,0,0,1,0.917,0.3738,1,0,0,0,0,0,1,0.997,4.9261
+hyundai coupe.jpg,1,1,0,0,0,0,0,0.897,0.381,6,6,0,0,0,0,0,0.83,5.339
+koenigsegg.jpg,6,6,0,0,0,0,0,0.749,0.4111,10,10,0,0,0,0,0,0.835,5.5815
+limo.jpg,2,1,1,0,0,0,0,0.661,0.5086,1,1,0,0,0,0,0,0.962,5.4047
+motorbike with car.jpg,2,1,0,0,1,0,0,0.888,0.4264,2,1,0,0,1,0,0,0.991,4.832
+motorcycle.jpg,1,0,0,0,1,0,0,0.944,0.5489,2,0,0,0,2,0,0,0.762,4.9439
+plane.jpg,1,0,0,0,0,0,1,0.92,0.3529,1,0,0,0,0,0,1,0.994,5.3816
