@@ -9,15 +9,16 @@ Models Used
 - Faster R-CNN ResNet50 FPN (Torchvision)
 
 How to Run:
+
 Install dependencies:
 
 pip install ultralytics torch torchvision pandas pillow opencv-python
 
 
-Place your images in a folder named images/.
+Place your images in a folder named images.
 Run:
 
-python main.py
+Computer Vision.ipynb
 
 Outputs:
 - comparison_table_detailed.csv — detection results
